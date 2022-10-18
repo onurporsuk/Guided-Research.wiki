@@ -1,4 +1,4 @@
-## Collaborative filtering, content-based filtering, hybrid approach, non-personalized recommendations, kNN
+### Collaborative filtering, content-based filtering, hybrid approach, non-personalized recommendations, kNN
 Oct 17-21
 
 ## Explicit rating vs. implicit feedback
