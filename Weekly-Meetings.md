@@ -1,8 +1,9 @@
 # Meeting 1 - 24.10.2022
 
+Outcomes
 
-
-
+* We will have a coding section in the meetings if the related topic allows.
+* Utilization of Github for the coding section and issue management will be included in the weekly work.
 
 
 # Meeting 2 - 31.10.2022
