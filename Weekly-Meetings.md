@@ -2,7 +2,7 @@
 
 Outcomes
 
-* We will have a coding section in the meetings if the related topic allows.
+* We will have a coding section in the meetings when the related topics allow.
 * Utilization of Github for the coding section and issue management will be included in the weekly work.
 
 
