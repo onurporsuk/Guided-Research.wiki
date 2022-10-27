@@ -9,6 +9,6 @@
 [Slide Presentation 1](https://github.com/honourrable/Guided-Research/files/9846183/Topic.1.pptx)
 
 
-# Explicit Rating vs. Implicit Feedback
+# Explicit feedback vs. implicit feedback, latent factor models - factorization models
 
 ## Papers read
