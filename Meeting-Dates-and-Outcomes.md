@@ -2,7 +2,7 @@
 
 * We will have a coding section in the meetings when the related topics allow, Colab was chosen.
 * More details will be provided in the following topics specifically about the weaknesses and strengths of methods/algorithms.
-* Utilization of Github for the coding section and issue management will be included in the weekly work.
+* Utilization of Github for the coding section and issue management will be included when it's required.
 
 
 # Meeting 2 - 07.11.2022
