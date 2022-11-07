@@ -7,8 +7,8 @@
 
 # Meeting 2 - 07.11.2022
 
-* I will learn how to choose K-NN's "metric" (distance measurement, e.g. euclidean, manhattan..) parameter manually by reading the relevant part in the textbook (Charu A.)
-* I'm going to learn some statistical testing techniques by reading the textbook.
+* I will learn how to choose K-NN's "metric" (distance measurement, e.g. euclidean, manhattan..) parameter manually.
+* I'm going to learn some statistical testing techniques.
 * Some code will be added to deal with the imbalance of the dataset which I've used in the practical session.
 
 
