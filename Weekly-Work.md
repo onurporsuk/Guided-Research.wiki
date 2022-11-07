@@ -12,3 +12,12 @@
 # Explicit feedback vs. implicit feedback, latent factor models - factorization models
 
 ## Papers read
+
+1. Koren, Y., Bell, R. and Volinsky, C., 2009. Matrix factorization techniques for recommender systems. Computer, (8), pp.30-37
+1. Hu, Y., Koren, Y. and Volinsky, C., 2008, December. Collaborative filtering for implicit feedback datasets. In Data Mining, 2008. ICDM'08. Eighth IEEE International Conference on (pp. 263-272). IEEE
+1. Aggarwal, C. C. “Recommender Systems: The Textbook”. Springer 2016. ISBN 978-3-319-29657-9
+
+[Slide Presentation 2](https://github.com/honourrable/Guided-Research/files/9954115/Topic.2.pptx)
+
+
+# Explicit ratings: SVD++, timeSVD++ and Implicit feedback – MF (negative sampling), WRMF
