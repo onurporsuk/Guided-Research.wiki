@@ -8,7 +8,7 @@
 # Meeting 2 - 07.11.2022
 
 * I will learn how to choose K-NN's "metric" (distance measurement, e.g. euclidean, manhattan..) parameter manually.
-* I'm going to learn some statistical testing techniques.
+* I'm going to learn some statistical testing techniques to be able to say whether there is an improvement or not when comparing different model performances after fine-tuning.
 * Some code will be added to deal with the imbalance of the dataset which I've used in the practical session.
 
 
