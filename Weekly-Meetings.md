@@ -7,71 +7,36 @@ Outcomes
 * Utilization of Github for the coding section and issue management will be included in the weekly work.
 
 
-# Meeting 2 - 31.10.2022
+# Meeting 2 - 07.11.2022
+
+* I will learn how to choose K-NN's "metric" (distance measurement, e.g. euclidean, manhattan..) parameter manually by reading the relevant part in the textbook (Charu A.)
+* I'm going to learn some statistical testing techniques by reading the textbook.
+* Some code will be added to deal with the imbalance of the dataset which I've used in the practical session.
+
+
+
+# Meeting 3 - 21.11.2022
 
 
 
 
 
-
-# Meeting 3 - 07.11.2022
-
-
-
-
-
-# Meeting 4 - 14.11.2022
+# Meeting 4 - 05.12.2022
 
 
 
 
 
-# Meeting 5 - 21.11.2022
+# Meeting 5 - 19.12.2022
 
 
 
 
 
-# Meeting 6 - 28.11.2022
+# Meeting 6 - 02.01.2023
 
 
 
 
 
-# Meeting 7 - 05.12.2022
-
-
-
-
-
-# Meeting 8 - 12.12.2022
-
-
-
-
-
-# Meeting 9 - 19.12.2022
-
-
-
-
-
-# Meeting 10 - 26.12.2022
-
-
-
-
-
-# Meeting 11 - 02.01.2023
-
-
-
-
-
-# Meeting 12 - 09.01.2023
-
-
-
-
-
-# Meeting 13 - 16.01.2023
+# Meeting 7 - 16.01.2023
