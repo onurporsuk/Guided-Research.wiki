@@ -11,7 +11,7 @@
 
 # Explicit feedback vs. implicit feedback, latent factor models - factorization models
 
-## Papers read
+## Papers or books read
 
 1. Koren, Y., Bell, R. and Volinsky, C., 2009. Matrix factorization techniques for recommender systems. Computer, (8), pp.30-37
 1. Hu, Y., Koren, Y. and Volinsky, C., 2008, December. Collaborative filtering for implicit feedback datasets. In Data Mining, 2008. ICDM'08. Eighth IEEE International Conference on (pp. 263-272). IEEE
