@@ -1,6 +1,6 @@
 # Collaborative filtering, content-based filtering, hybrid approach, non-personalized recommendations, kNN
 
-## Papers or books read
+## Papers or books to read
 
 1. Aggarwal, C. C. “Recommender Systems: The Textbook”. Springer 2016. ISBN 978-3-319-29657-9
 1. Ricci, F., Rokach, L., Shapira, B., Kantor, P.B., Recommender Systems Handbook (2011).
@@ -11,7 +11,7 @@
 
 # Explicit feedback vs. implicit feedback, latent factor models - factorization models
 
-## Papers or books read
+## Papers or books to read
 
 1. Koren, Y., Bell, R. and Volinsky, C., 2009. Matrix factorization techniques for recommender systems. Computer, (8), pp.30-37
 1. Hu, Y., Koren, Y. and Volinsky, C., 2008, December. Collaborative filtering for implicit feedback datasets. In Data Mining, 2008. ICDM'08. Eighth IEEE International Conference on (pp. 263-272). IEEE
@@ -22,6 +22,9 @@
 
 # Explicit ratings: SVD++, timeSVD++ and Implicit feedback – MF (negative sampling), WRMF
 
+## Papers or books to read
+
 1. Aggarwal, C. C. “Recommender Systems: The Textbook”. Springer 2016. ISBN 978-3-319-29657-9
 1. Rendle, S., Freudenthaler, C., Gantner, Z. and Schmidt-Thieme, L., 2009, June. BPR: Bayesian personalized ranking from implicit feedback. In Proceedings of the twenty-fifth conference on uncertainty in artificial intelligence (pp. 452-461). AUAI Press.
 1. Y. Ko, J. -S. Yu, H. -K. Bae, Y. Park, D. Lee and S. -W. Kim, "MASCOT: A Quantization Framework for Efficient Matrix Factorization in Recommender Systems," 2021 IEEE International Conference on Data Mining (ICDM), 2021, pp. 290-299, doi: 10.1109/ICDM51629.2021.00039.
+
