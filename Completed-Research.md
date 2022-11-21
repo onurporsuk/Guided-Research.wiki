@@ -28,3 +28,10 @@
 1. Rendle, S., Freudenthaler, C., Gantner, Z. and Schmidt-Thieme, L., 2009, June. BPR: Bayesian personalized ranking from implicit feedback. In Proceedings of the twenty-fifth conference on uncertainty in artificial intelligence (pp. 452-461). AUAI Press.
 1. Y. Ko, J. -S. Yu, H. -K. Bae, Y. Park, D. Lee and S. -W. Kim, "MASCOT: A Quantization Framework for Efficient Matrix Factorization in Recommender Systems," 2021 IEEE International Conference on Data Mining (ICDM), 2021, pp. 290-299, doi: 10.1109/ICDM51629.2021.00039.
 
+[Slide Presentation 3](https://github.com/onurporsuk/Guided-Research/files/10059357/Topic.3.pptx)
+
+
+# Empirical analysis
+
+## Papers or books to read
+
