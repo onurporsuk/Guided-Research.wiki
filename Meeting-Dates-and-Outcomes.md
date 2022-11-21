@@ -14,6 +14,8 @@
 
 # Meeting 3 - 21.11.2022
 
+* I will write the midterm report using Latex.
+* We completed the Colab practical session for now. When we discuss a new algorithm, I will start working on that by finding a new dataset where the domain does not require deep information.
 
 
 
