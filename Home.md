@@ -4,7 +4,7 @@ Completed research about planned topics will be documented under this Wiki.
 
 Authorised users for the study:
 
-* Ayşe Başar
+* [Ayşe Başar](https://github.com/aysebener)
 * [Suzan Üsküdarlı](https://github.com/uskudarli)
 * [Onur Porsuk](https://github.com/honourrable)
 
