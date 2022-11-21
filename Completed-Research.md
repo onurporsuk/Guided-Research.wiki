@@ -26,7 +26,8 @@
 
 1. Aggarwal, C. C. “Recommender Systems: The Textbook”. Springer 2016. ISBN 978-3-319-29657-9
 1. [Rendle, S., Freudenthaler, C., Gantner, Z. and Schmidt-Thieme, L., 2009, June. BPR: Bayesian personalized ranking from implicit feedback. In Proceedings of the twenty-fifth conference on uncertainty in artificial intelligence (pp. 452-461). AUAI Press.
-](https://github.com/onurporsuk/Guided-Research/blob/ceb3d9f65018e166ff9bc6a30b1646f5439f0d52/6.%20BPR%20-%20Bayesian%20Personalized%20Ranking%20from%20Implicit%20Feedback.pdf)
+](https://github.com/onurporsuk/Guided-Research/blob/98eda25e2e3fa1c5aa6611fef5a7ea0d38205cfc/References/BPR%20-%20Bayesian%20Personalized%20Ranking%20from%20Implicit%20Feedback.pdf)
+1. [Koren, Yehuda. "Factorization meets the neighborhood: a multifaceted collaborative filtering model." Proceedings of the 14th ACM SIGKDD international conference on Knowledge discovery and data mining. 2008.](https://github.com/onurporsuk/Guided-Research/blob/98eda25e2e3fa1c5aa6611fef5a7ea0d38205cfc/References/Factorization%20Meets%20the%20Neighborhood_Yehuda%20Koren.pdf)
 1. Y. Ko, J. -S. Yu, H. -K. Bae, Y. Park, D. Lee and S. -W. Kim, "MASCOT: A Quantization Framework for Efficient Matrix Factorization in Recommender Systems," 2021 IEEE International Conference on Data Mining (ICDM), 2021, pp. 290-299, doi: 10.1109/ICDM51629.2021.00039.
 
 [Slide Presentation 3](https://github.com/onurporsuk/Guided-Research/files/10059357/Topic.3.pptx)
