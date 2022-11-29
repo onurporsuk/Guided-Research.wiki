@@ -35,5 +35,7 @@
 
 # Empirical analysis
 
-## Papers or books to read
+The Colab notebook link is provided below.
+
+https://colab.research.google.com/drive/18IlpsxxtGB678g8-eeqifrasHG1vpYbL?usp=sharing
 
