@@ -39,5 +39,5 @@ The Colab notebook link was provided below.
 
 https://colab.research.google.com/drive/18IlpsxxtGB678g8-eeqifrasHG1vpYbL?usp=sharing
 
-The relevant issue is [#1]
+The relevant issue is [#1](../issues/1)
 
