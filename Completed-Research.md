@@ -39,5 +39,5 @@ The Colab notebook link was provided below.
 
 https://colab.research.google.com/drive/18IlpsxxtGB678g8-eeqifrasHG1vpYbL?usp=sharing
 
-The task was created in issue [#1](../issues/1).
+The task was created and completed in issue [#1](../issues/1).
 
