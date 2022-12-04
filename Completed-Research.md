@@ -33,11 +33,10 @@
 [Slide Presentation 3](https://github.com/onurporsuk/Guided-Research/files/10059357/Topic.3.pptx)
 
 
-# Empirical analysis
+# Empirical analysis and Midterm Report
 
-The Colab notebook link was provided below.
-
+1. The Colab notebook link was provided below. The relevant task was created and completed in issue [#1](../issues/1).
 https://colab.research.google.com/drive/18IlpsxxtGB678g8-eeqifrasHG1vpYbL?usp=sharing
-
-The task was created and completed in issue [#1](../issues/1).
+1. The midterm report can be viewed below.
+[Recommender Systems - Onur Porsuk, Ayse Basar and Suzan Uskudarli](https://github.com/onurporsuk/Guided-Research/blob/c5fda934728e9c91d38ba728547819545b8ee402/Midterm%20Report.pdf)
 
