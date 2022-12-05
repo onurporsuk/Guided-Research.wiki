@@ -22,8 +22,9 @@
 
 # Meeting 4 - 05.12.2022
 
-
-
+* In the final report, I will add my own critical thinking about the subjects' benefits and pitfalls. Also, I will give the citation for everything which does not completely belong to me. When writing a paper, I will always write about future work.
+* For the practical session, checking duplicates will be the first operation. Then, I will fill "missing cells" by mean instead of 0. I will try another method and compare the results.
+   * s
 
 
 # Meeting 5 - 19.12.2022
