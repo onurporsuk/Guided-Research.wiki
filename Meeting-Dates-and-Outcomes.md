@@ -24,9 +24,9 @@
 
 * In the final report, I will add my own critical thinking about the subjects' benefits and pitfalls. Also, I will give the citation for everything which does not completely belong to me. When writing a paper, I will always write about future work.
 * For the practical session, I will do the followings:
-   * Checking duplicates by user ID and movie ID.
+   * Checking duplicates by user ID and movie ID
    * Filling by mean instead of 0
-   * Using another method and comparing the results
+   * Using another method and comparing the results.
 
 
 
