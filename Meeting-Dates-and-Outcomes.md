@@ -26,7 +26,7 @@
 * For the practical session, I will do the followings:
    * Checking duplicates by user ID and movie ID
    * Filling by mean instead of 0
-   * Using another method and comparing the results.
+   * Using another method and comparing the results
 
 
 
