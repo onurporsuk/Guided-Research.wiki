@@ -45,3 +45,4 @@ https://colab.research.google.com/drive/18IlpsxxtGB678g8-eeqifrasHG1vpYbL?usp=sh
 
 # Loss types, learning to rank – BPR and Evaluation metrics, beyond accuracy – coverage, novelty, serendipity, diversity, persistency
 
+1. [Karatzoglou, Alexandros, Linas Baltrunas, and Yue Shi. "Learning to rank for recommender systems." Proceedings of the 7th ACM Conference on Recommender Systems. 2013.](https://github.com/onurporsuk/Guided-Research/blob/35b097bbce4db35313c7510fe2fc6308028b5645/References/Ek.%20Learning%20to%20rank%20for%20recommender%20systems.pdf)
