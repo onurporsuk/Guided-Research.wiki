@@ -10,9 +10,9 @@
 
 
 
-# Explicit feedback vs. implicit feedback, latent factor models - factorization models
+## Explicit feedback vs. implicit feedback, latent factor models - factorization models
 
-## Papers or books to read
+### Papers or books to read
 
 1. Koren, Y., Bell, R. and Volinsky, C., 2009. Matrix factorization techniques for recommender systems. Computer, (8), pp.30-37
 1. Hu, Y., Koren, Y. and Volinsky, C., 2008, December. Collaborative filtering for implicit feedback datasets. In Data Mining, 2008. ICDM'08. Eighth IEEE International Conference on (pp. 263-272). IEEE
@@ -22,9 +22,9 @@
 
 
 
-# Explicit ratings: SVD++, timeSVD++ and Implicit feedback – MF (negative sampling), WRMF
+## Explicit ratings: SVD++, timeSVD++ and Implicit feedback – MF (negative sampling), WRMF
 
-## Papers or books to read
+### Papers or books to read
 
 1. Aggarwal, C. C. “Recommender Systems: The Textbook”. Springer 2016. ISBN 978-3-319-29657-9
 1. [Rendle, S., Freudenthaler, C., Gantner, Z. and Schmidt-Thieme, L., 2009, June. BPR: Bayesian personalized ranking from implicit feedback. In Proceedings of the twenty-fifth conference on uncertainty in artificial intelligence (pp. 452-461). AUAI Press.
@@ -36,7 +36,7 @@
 
 
 
-# Empirical analysis and Midterm Report
+## Empirical analysis and Midterm Report
 
 1. The Colab notebook link was provided below. The relevant task was created and completed in issue [#1](../issues/1).
 https://colab.research.google.com/drive/18IlpsxxtGB678g8-eeqifrasHG1vpYbL?usp=sharing
@@ -47,7 +47,7 @@ https://colab.research.google.com/drive/18IlpsxxtGB678g8-eeqifrasHG1vpYbL?usp=sh
 
 
 
-# Loss types, learning to rank – BPR and Evaluation metrics, beyond accuracy – coverage, novelty, serendipity, diversity, persistency
+## Loss types, learning to rank – BPR and Evaluation metrics, beyond accuracy – coverage, novelty, serendipity, diversity, persistency
 
 1. [Karatzoglou, Alexandros, Linas Baltrunas, and Yue Shi. "Learning to rank for recommender systems." Proceedings of the 7th ACM Conference on Recommender Systems. 2013.](https://github.com/onurporsuk/Guided-Research/blob/35b097bbce4db35313c7510fe2fc6308028b5645/References/Ek.%20Learning%20to%20rank%20for%20recommender%20systems.pdf)
 1. [Del Olmo, Félix Hernández, and Elena Gaudioso. "Evaluation of recommender systems: A new approach." Expert Systems with Applications 35.3 (2008): 790-804.](https://github.com/onurporsuk/Guided-Research/blob/df1dafbc1c9c8a037286561a0f28754d682c3cac/References/Ek.%20Evaluation%20of%20Recommender%20Systems%20-%20A%20New%20Approach.pdf)
@@ -57,7 +57,7 @@ https://colab.research.google.com/drive/18IlpsxxtGB678g8-eeqifrasHG1vpYbL?usp=sh
 
 
 
-# Empirical Analysis and Advanced topics – Cold Start, Incorporate User Preferences
+## Empirical Analysis and Advanced topics – Cold Start, Incorporate User Preferences
 
 
 
