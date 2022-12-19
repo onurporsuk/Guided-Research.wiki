@@ -32,7 +32,10 @@
 
 # Meeting 5 - 19.12.2022
 
-
+* For the practical session, I will do the followings:
+   * Changing from user mean to item mean when filling by mean
+   * Providing reason why Pearson Correlation was decided to use for user similarity
+   * Comparing results with some metrics
 
 
 
