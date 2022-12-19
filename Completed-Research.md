@@ -1,6 +1,6 @@
-# Collaborative filtering, content-based filtering, hybrid approach, non-personalized recommendations, kNN
+## Collaborative filtering, content-based filtering, hybrid approach, non-personalized recommendations, kNN
 
-## Papers or books to read
+### Papers or books to read
 
 1. Aggarwal, C. C. “Recommender Systems: The Textbook”. Springer 2016. ISBN 978-3-319-29657-9
 1. Ricci, F., Rokach, L., Shapira, B., Kantor, P.B., Recommender Systems Handbook (2011).
