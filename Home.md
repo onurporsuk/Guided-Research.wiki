@@ -1,4 +1,4 @@
-# Welcome to Guided Research
+## Welcome to Guided Research
 
 Completed research about planned topics will be documented under this Wiki.
 
