@@ -59,6 +59,6 @@ https://colab.research.google.com/drive/18IlpsxxtGB678g8-eeqifrasHG1vpYbL?usp=sh
 
 ## Empirical Analysis and Advanced topics – Cold Start, Incorporate User Preferences
 
-
+1. [Igbe, Tobore, and Bolanle Ojokoh. "Incorporating user’s preferences into scholarly publications recommendation." Intelligent Information Management 8.02 (2016): 27.](https://github.com/onurporsuk/Guided-Research/blob/master/References/Ek.%20Incorporating%20User%E2%80%99s%20Preferences%20into%20Scholarly%20Publications%20Recommendation.pdf)
 
 
