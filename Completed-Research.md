@@ -64,3 +64,10 @@ https://colab.research.google.com/drive/18IlpsxxtGB678g8-eeqifrasHG1vpYbL?usp=sh
 
 [Slide Presentation 6](https://github.com/onurporsuk/Guided-Research/files/10328944/Meeting.6.pptx)
 
+
+
+## Multiple Feedback Types, Context-aware Recommendations and Block Chain Based Recommender Systems
+
+
+
+
