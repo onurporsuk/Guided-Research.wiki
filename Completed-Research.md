@@ -60,7 +60,7 @@ https://colab.research.google.com/drive/18IlpsxxtGB678g8-eeqifrasHG1vpYbL?usp=sh
 ## Advanced topics (Cold Start, Incorporate User Preferences), Multiple Feedback Types, Context-aware Recommendations and Block Chain Based Recommender Systems
 
 1. [Igbe, Tobore, and Bolanle Ojokoh. "Incorporating user’s preferences into scholarly publications recommendation." Intelligent Information Management 8.02 (2016): 27.](https://github.com/onurporsuk/Guided-Research/blob/master/References/Ek.%20Incorporating%20User%E2%80%99s%20Preferences%20into%20Scholarly%20Publications%20Recommendation.pdf)
-1. [Livne, Amit, et al. "Evolving context-aware recommender systems with users in mind." Expert Systems with Applications 189 (2022): 116042.](https://github.com/onurporsuk/Guided-Research/blob/0559bb3451eb6338add24b87dbaaf54bca9e0c27/References/Ek.%20Evolving%20Context-Aware%20Recommender%20Systems%20With%20Users%20in%20Mind.pdf)
+1. [Adomavicius, Gediminas, and Alexander Tuzhilin. "Context-aware recommender systems." Recommender systems handbook. Springer, Boston, MA, 2011. 217-253.](https://github.com/onurporsuk/Guided-Research/blob/1193495d86aa97a674fba3e093669d7583039766/References/Ek.%20Context-Aware%20Recommender%20Systems.pdf)
 1. Aggarwal, C. C. “Recommender Systems: The Textbook”. Springer 2016. ISBN 978-3-319-29657-9
 
 
