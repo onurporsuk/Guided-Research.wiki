@@ -61,6 +61,7 @@ https://colab.research.google.com/drive/18IlpsxxtGB678g8-eeqifrasHG1vpYbL?usp=sh
 
 1. [Igbe, Tobore, and Bolanle Ojokoh. "Incorporating user’s preferences into scholarly publications recommendation." Intelligent Information Management 8.02 (2016): 27.](https://github.com/onurporsuk/Guided-Research/blob/master/References/Ek.%20Incorporating%20User%E2%80%99s%20Preferences%20into%20Scholarly%20Publications%20Recommendation.pdf)
 1. [Adomavicius, Gediminas, and Alexander Tuzhilin. "Context-aware recommender systems." Recommender systems handbook. Springer, Boston, MA, 2011. 217-253.](https://github.com/onurporsuk/Guided-Research/blob/1193495d86aa97a674fba3e093669d7583039766/References/Ek.%20Context-Aware%20Recommender%20Systems.pdf)
+1. [Himeur, Yassine, et al. "Blockchain-based recommender systems: Applications, challenges and future opportunities." Computer Science Review 43 (2022): 100439.](https://github.com/onurporsuk/Guided-Research/blob/e105748d23d067d07879316141ede8a73ee791ce/References/Blockchain-based%20RS%20Applications,%20Challenges%20and%20Future%20Opportunities.pdf)
 1. Aggarwal, C. C. “Recommender Systems: The Textbook”. Springer 2016. ISBN 978-3-319-29657-9
 
 
