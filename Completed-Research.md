@@ -64,8 +64,6 @@ https://colab.research.google.com/drive/18IlpsxxtGB678g8-eeqifrasHG1vpYbL?usp=sh
 1. [Himeur, Yassine, et al. "Blockchain-based recommender systems: Applications, challenges and future opportunities." Computer Science Review 43 (2022): 100439.](https://github.com/onurporsuk/Guided-Research/blob/e105748d23d067d07879316141ede8a73ee791ce/References/Blockchain-based%20RS%20Applications,%20Challenges%20and%20Future%20Opportunities.pdf)
 1. Aggarwal, C. C. “Recommender Systems: The Textbook”. Springer 2016. ISBN 978-3-319-29657-9
 
-
-
-
+[Slide Presentation 6](https://github.com/onurporsuk/Guided-Research/files/10372745/Meeting.6.pptx)
 
 
