@@ -39,10 +39,9 @@
 
 
 
-## Meeting 6 - 02.01.2023
+## Meeting 6 - 09.01.2023
 
-
-
-
-
-## Meeting 7 - 16.01.2023
+* I will send a document which contains more details about the terms below:
+  * Social feedback type's definition
+  * Clarifying why scalability and data privacy of block chain based RS have disadvantage side
+* In the final report, I will bring everything together in a flow. I will mention some research question about the methods that have not been used or other relevant topics in RS domain
